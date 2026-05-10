@@ -1,0 +1,10 @@
+ipykernel
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+xgboost
+plotly
+missingno
+streamlit
